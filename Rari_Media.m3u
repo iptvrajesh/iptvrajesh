@@ -33,7 +33,7 @@ MALAYALAM - മലയാളം
 #https://as-net.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starasianet1_live_https/index.m3u8
 #https://live.drmlive-02.workers.dev/yupptv/fta/asianet-tv.m3u8
 
-#EXTINF:-1 group-title="Malayalam" tvg-logo="https://www.medianews4u.com/wp-content/uploads/2015/08/Asianet-HD-Logo-1-2.jpg",ASIANET HD
+#EXTINF:-1 group-title="Malayalam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_HD.png",ASIANET HD
 #EXTVLCOPT:http-referrer=https://bhoomtv.me
 #EXTVLCOPT:http-origin=https://bhoomtv.me
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
@@ -44,7 +44,7 @@ https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccda
 #http://217.20.112.199/asianet/index.m3u8
 #https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/AsianetHD.m3u8
 
-#EXTINF:-1 group-title="Malayalam" tvg-logo="https://www.medianews4u.com/wp-content/uploads/2015/08/Asianet-HD-Logo-1-2.jpg",ASIANET HD USA
+#EXTINF:-1 group-title="Malayalam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_HD.png",ASIANET HD USA
 #EXTVLCOPT:http-referrer=https://bhoomtv.me
 #EXTVLCOPT:http-origin=https://bhoomtv.me
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
@@ -91,9 +91,10 @@ https://livestream6.sunnxt.com/30612a1b269d4a18aa14657641c47515/SuryaTVB_IN_inde
 https://livestream15.sunnxt.com/d719fad367614ee5baad747822767ad8/SuryaTVHDB_IN_index.mpd
 
 #EXTINF:-1 group-title="Malayalam" tvg-logo="https://ik.imagekit.io/a9ilvccwf/Zee%20Keralam%20HD.png?updatedAt=1756821211166",Z KERALAM HD
+https://yt-live-proxy.npashru.workers.dev/zeekeralam
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e48fe91781b34ae1b33f7978211c7f54:e48c42ca7569be5f0c8e92937f138837
-https://d2o8pibksxtln6.cloudfront.net/live/media/Zee_Keralam_HD/dash/Zee_Keralam_HD.mpd
+#https://d2o8pibksxtln6.cloudfront.net/live/media/Zee_Keralam_HD/dash/Zee_Keralam_HD.mpd
 #https://la.drmlive.net/tp/zee5/129/index.m3u8
 #https://jio.drmlive.net/jio/bpk-tv/Zee_Keralam_HD_MOB/Fallback/index.m3u8
 #https://jt.drmlive.net/jiotvplus/1641.mpd
@@ -122,7 +123,7 @@ https://ddash74r36xqp.cloudfront.net/master.m3u8
 #http://14.96.244.82:5001/live/723.m3u8
 #https://jio.drmlive.net/jio/bpk-tv/Amrita_TV_MOB/Fallback/index.m3u8
 
-#EXTINF:-1 group-title="Malayalam" tvg-logo="https://img.media.jio.com/imagespublic/26/35/KairaliTV_1574693221565_tv.jpg",KAIRALI TV
+#EXTINF:-1 group-title="Malayalam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Kairali_TV.png",KAIRALI TV
 https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
 #http://14.96.244.82:5001/live/710.m3u8
 #https://jio.drmlive.net/jio/bpk-tv/Kairali_TV_MOB/Fallback/index.m3u8
@@ -172,7 +173,7 @@ https://ev-hw-fast-mpd.starzplayarabia.com/Asianet_Cinema/dash/drm/index.mpd
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/playlist.m3u8
 #https://jt.drmlive.net/jiotvplus/459.mpd
 
-#EXTINF:-1 group-title="Malayalam" tvg-logo="https://dtil.tmsimg.com/assets/s158302_ld_h15_aa.png?lock=1920x1080",ASIANET MOVIES HD
+#EXTINF:-1 group-title="Malayalam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_Movies_HD.png",ASIANET MOVIES HD
 #EXTVLCOPT:http-referrer=https://bhoomtv.me
 #EXTVLCOPT:http-origin=https://bhoomtv.me
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
@@ -182,7 +183,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/playlist.m
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/asianetmovies_live_https/index.m3u8
 #https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies1.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="Malayalam" tvg-logo="https://dtil.tmsimg.com/assets/s158302_ld_h15_aa.png?lock=1920x1080",ASIANET MOVIES HD USA
+#EXTINF:-1 group-title="Malayalam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_Movies_HD.png",ASIANET MOVIES HD USA
 #EXTVLCOPT:http-referrer=https://bhoomtv.me
 #EXTVLCOPT:http-origin=https://bhoomtv.me
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
@@ -296,9 +297,9 @@ http://14.96.244.82:5001/live/1250.m3u8
 #https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/24_nim_https/110322/channel24/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d5/Big-tv-malayalam.png" group-title="Malayalam",BIGTV 24x7
-#https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
+https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
 #https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
-http://14.96.244.82:5001/live/3567.m3u8
+#http://14.96.244.82:5001/live/3567.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaHzr8J6QE7Q8eMle-zOq1r7h1y1kPBblgdg&s" group-title="Malayalam",NTV HD
 https://stream.logichost.in/NTV/live/chunklist_w1420234415.m3u8
@@ -356,11 +357,12 @@ https://cdn.pishow.tv/ott/live/1510/master.m3u8
 https://d1ty2af03alkwd.cloudfront.net/index_4.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.keralavisionnews.com/assets/images/logo.png" group-title="Malayalam",KERALA VISION NEWS
+https://yt-live-proxy.npashru.workers.dev/keralavision
 #https://www.youtube.com/@keralavisionnews24x7/live
 #https://ytlive.iptvhub.workers.dev/stream/keralavisionnews24x7/index.m3u8
 #https://ythls-v3.onrender.com/channel/UCuo69XR8nCP4Ss8ko_5Xbuw.m3u8
 #https://worker-utube.rajesh-cherukutty.workers.dev/channel/UCuo69XR8nCP4Ss8ko_5Xbuw.m3u8
-https://ythls.armelin.one/channel/UCuo69XR8nCP4Ss8ko_5Xbuw.m3u8
+#https://ythls.armelin.one/channel/UCuo69XR8nCP4Ss8ko_5Xbuw.m3u8
 
 #EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MEDIA_ONE/images/LOGO_HD/image.png" group-title="Malayalam",MEDIA ONE
 https://cdn.pishow.tv/ott/live/1481/master.m3u8
@@ -846,6 +848,7 @@ https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
 
 #EXTINF:-1 group-title="Tamil" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-11616-j9k04eo0-v1/imageContent-11616-j9k04eo0-m1.png",MURASU TV
 https://segment.yuppcdn.net/050522/murasu/playlist.m3u8
+https://medtaor.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/plives/050522/murasu/playlist.m3u8
 #https://live.drmlive-02.workers.dev/yupptv/fta/murasu.m3u8
 
 #EXTINF:1 tvg-logo="https://dtil.tmsimg.com/assets/s142548_ld_h15_aa.png" group-title="Tamil",ADITHYA TV 
@@ -1130,6 +1133,9 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:3A:93:FD&stream=734185&e
 
 #EXTINF:-1  group-title="Tamil" tvg-logo="https://i.ibb.co/KFHXF5F/images.jpg",TAMIL CINEMA HD 11
 https://datahub11.com:443/live/223344/556677/136398.ts
+
+#EXTINF:-1 tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/CHIT_Thumbnail-v1/CHIT_Thumbnail.png" group-title="Tamil", CHITHIRAM
+https://cdn.pishow.tv/ott/live/1243/master.m3u8
 
 ===========================================================================================================================================
 HINDI - हिंदी
@@ -2158,7 +2164,8 @@ https://stream.snexus.co/live/SN_WILDLIFE/main_stream.m3u8
 #https://solhtvhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Sports",SIYATHA TV
-https://edge3-moblive.yuppcdn.net/transhd2/smil:siytv08.smil/playlist.m3u8?dvr
+https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
+#https://edge3-moblive.yuppcdn.net/transhd2/smil:siytv08.smil/playlist.m3u8?dvr
 
 #EXTINF:-1 tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Lancs_TV_HD.png" group-title="Sports",LANCS TV HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -2461,8 +2468,8 @@ https://mix.drmlive.net/mix/xiaomi-66226.m3u8
 #https://cdn.pishow.tv/ott/live/227/master.m3u8
 
 #EXTINF:-1 group-title="Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Pix_HD.png",SONY PIX HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://tv.cloudcdn.me:80/live.ts?channelId=189&uid=19260&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
+https://sonyliv.joker-verse.workers.dev/master.m3u8?id=1000009258&uid=8004188626&pass=61498d15
 #https://la.drmlive.net/tp/sliv-pix.m3u8
 #https://sl.vodep39240327.workers.dev/channel/SONY PIX HD.m3u8
 #https://b4uplay.com/sliv/stream.m3u8?id=1000009258
@@ -2935,8 +2942,9 @@ https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/playlist.m3u8
 
 #EXTINF:-1 group-title="News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-9000-j7rkz0m0-v1/imageContent-9000-j7rkz0m0-m1.png",WION
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #https://la.drmlive.net/tp/zee-wion.m3u8
-https://in1.sunilprasad.com.np/yuppLive/wion/master.m3u8
+#https://in1.sunilprasad.com.np/yuppLive/wion/master.m3u8
 #https://live.drmlive-02.workers.dev/zee/wion.m3u8
 #https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 
